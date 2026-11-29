@@ -50,7 +50,7 @@
 
 ### 第10条（お問い合わせ）
 
-本契約に関するお問い合わせは、`tsukuru.llc.28@gmail.com` までご連絡ください。
+本契約に関するお問い合わせは、`info@tsukurullc.com` までご連絡ください。
 
 **Copyright (c) 2026 Takeshi Arai. All Rights Reserved.**
 
@@ -101,6 +101,6 @@ This Agreement is governed by and construed in accordance with the **laws of Jap
 
 ### 10. Contact
 
-For inquiries regarding this Agreement, contact `tsukuru.llc.28@gmail.com`.
+For inquiries regarding this Agreement, contact `info@tsukurullc.com`.
 
 **Copyright (c) 2026 Takeshi Arai. All Rights Reserved.**
