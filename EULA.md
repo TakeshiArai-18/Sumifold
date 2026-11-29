@@ -1,7 +1,7 @@
 # Sumifold エンドユーザー使用許諾契約書 (EULA) / End-User License Agreement
 
-**最終更新日 / Last updated: 2026-06-27**
-**バージョン / Applies to: Sumifold 0.9.0 以降（署名版 1.0.0 リリース時に改訂予定）**
+**最終更新日 / Last updated: 2026-11-29**
+**バージョン / Applies to: Sumifold 1.0.0 以降 / Sumifold 1.0.0 and later**
 
 ---
 
@@ -15,9 +15,9 @@
 
 権利者は、お客様に対し、本契約の条件に従い、本ソフトウェアを個人的または社内業務の目的で使用する、非独占的かつ譲渡不能な権利を許諾します。本ソフトウェアの著作権その他一切の知的財産権は権利者に帰属し、本契約はお客様にこれらの権利を移転するものではありません（All Rights Reserved）。
 
-### 第3条（ベータ版であることの確認）
+### 第3条（未署名であることの確認）
 
-本ソフトウェアはバージョン 0.9.0 系の**公開ベータ版**であり、**コード署名がされていません**。インストール時に Microsoft Defender SmartScreen 等の警告が表示される場合があります。お客様は、本ソフトウェアが開発途上にあり、不具合・データ損失・予期しない動作を含みうることを理解の上で使用するものとします。
+本ソフトウェアは**コード署名がされていません**。インストール時に Microsoft Defender SmartScreen 等の警告が表示される場合があります。お客様は、本ソフトウェアが不具合・データ損失・予期しない動作を含みうることを理解の上で使用するものとします。
 
 ### 第4条（禁止事項）
 
@@ -27,6 +27,8 @@
 2. 本ソフトウェアの再配布、再使用許諾、貸与、または販売（権利者の事前の書面による許可がある場合を除く）
 3. 著作権表示その他の権利表示の削除または改変
 4. 適用法令に違反する態様での使用
+
+本ソフトウェアには、第三者のオープンソースソフトウェアが含まれています。当該ソフトウェアには本契約ではなくそれぞれのライセンスが適用され、本条を含む本契約のいかなる条項も、当該ライセンスがお客様に認める権利を制限するものではありません。各コンポーネントとそのライセンスは、本ソフトウェアの配布ページおよび本ソフトウェアのヘルプメニューから参照できる `THIRD-PARTY-NOTICES.txt` に記載しています。
 
 ### 第5条（無保証 / AS-IS）
 
@@ -66,9 +68,9 @@ This End-User License Agreement (the "Agreement") is a legal agreement between T
 
 Subject to the terms of this Agreement, the Licensor grants you a non-exclusive, non-transferable right to use the Software for personal or internal business purposes. All copyright and other intellectual property rights in the Software remain with the Licensor; this Agreement does not transfer any such rights to you (All Rights Reserved).
 
-### 3. Beta Notice
+### 3. Unsigned Build Notice
 
-The Software is a **public beta** in the 0.9.0 line and is **not code-signed**. Warnings from Microsoft Defender SmartScreen or similar may appear during installation. You acknowledge that the Software is under development and may contain defects, may cause data loss, and may behave unexpectedly.
+The Software is **not code-signed**. Warnings from Microsoft Defender SmartScreen or similar may appear during installation. You acknowledge that the Software may contain defects, may cause data loss, and may behave unexpectedly.
 
 ### 4. Restrictions
 
@@ -78,6 +80,8 @@ You may not:
 2. redistribute, sublicense, rent, lease, or sell the Software (except with the Licensor's prior written permission);
 3. remove or alter any copyright or other proprietary notices; or
 4. use the Software in any manner that violates applicable law.
+
+The Software includes third-party open-source software. Such software is governed by its own license terms rather than this Agreement, and nothing in this Agreement, including this Section, limits any rights granted to you under those licenses. The components and their licenses are listed in `THIRD-PARTY-NOTICES.txt`, available from the Software's distribution page and from the Software's Help menu.
 
 ### 5. No Warranty (AS-IS)
 
