@@ -47,7 +47,7 @@
 
 ### 5. お問い合わせ
 
-本ポリシーに関するお問い合わせは `tsukuru.llc.28@gmail.com` までご連絡ください。
+本ポリシーに関するお問い合わせは `info@tsukurullc.com` までご連絡ください。
 
 ### 6. 改訂
 
@@ -97,7 +97,7 @@ The Licensor does not sell or provide your information to third parties (no such
 
 ### 5. Contact
 
-For inquiries regarding this policy, contact `tsukuru.llc.28@gmail.com`.
+For inquiries regarding this policy, contact `info@tsukurullc.com`.
 
 ### 6. Revisions
 
