@@ -1,7 +1,7 @@
 # Sumifold プライバシーポリシー / Privacy Policy
 
-**最終更新日 / Last updated: 2026-06-27**
-**バージョン / Applies to: Sumifold 0.9.0 以降**
+**最終更新日 / Last updated: 2026-11-29**
+**バージョン / Applies to: Sumifold 1.0.0 以降 / Sumifold 1.0.0 and later**
 
 ---
 
