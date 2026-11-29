@@ -6,7 +6,7 @@ Windows 向けの Markdown エディタ。Mermaid / KaTeX / Shiki / Graphviz に
 A Markdown editor for Windows with rich preview (Mermaid / KaTeX / Shiki / Graphviz),
 workspace-wide full-text search, autosave, and crash recovery.
 
-> **安定版 / Stable — v1.0.0**
+> **安定版 / Stable — v1.1.0**
 > 本リリースは**未署名**です（コード署名は今後の課題です）。初回起動時の SmartScreen 警告については下記をご覧ください。
 > This release is **unsigned** (code signing is planned for a future release). See below about the SmartScreen warning on first run.
 
