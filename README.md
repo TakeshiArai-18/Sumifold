@@ -86,5 +86,5 @@ You can also check manually via **Help > Check for updates**.
 
 - 不具合報告・要望: [Issues](https://github.com/TakeshiArai-18/Sumifold/issues)
 - その他のお問い合わせ: `info@tsukurullc.com`
-
+- 作者サイト: [つくる（TSUKURU）](https://tsukurullc.com/)
 **Copyright (c) 2026 Takeshi Arai. All Rights Reserved.**
